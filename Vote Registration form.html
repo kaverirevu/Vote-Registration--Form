@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>document</title>
+        <style>
+          body{
+            height: 100vh;
+            width: 300vh;
+          }  
+           form{
+            background-image: linear-gradient(rgb(239, 192, 255),rgb(0, 221, 255));
+            border: 3px solid black;
+            padding: 25px;
+            width:400px;
+           }
+           label{
+            color: white;
+           }
+           .button{ 
+            cursor: pointer;
+            
+           }
+        </style>
+    </head>
+    <body>
+     <form>
+        
+        <h1 style="color:rgb(200, 93, 93);">Vote Registration</h1>
+        <label for="name">NAME:</label>
+        <br/>
+        <input type="text" id="name" placeholder="Frist Name">
+        <input type="text" id="name" placeholder="Last Name"><br/><br/>
+        <label for="DOB">DOB:</label><br/>
+        <input type="date" id="DOB" placeholder="" type="checkbox"><br/><br/>
+        <label for="phno">Mobile Number:</label><br/>
+        <input type="number" id="phno"  type="checkbox"><br/><br/>
+        <label for="Aadhar Number">Aadhar Number:</label><br/>
+        <input type="number" id="Aadhar Number"  type="checkbox"><br/><br/>
+        <label for="gender"name="Gender">Gender</label><br/>
+        <input type="radio" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="Female">
+        <label for="Female">Female</label>
+        <input type="radio" name="gender" value="Others">
+        <label for="others">Others</label>
+        <br/><br/>
+        <label for="lang">Languages:</label>
+        <input type="checkbox">
+        <label>Telugu</label>
+        <input type="checkbox">
+        <label>English</label>
+        <input type="checkbox">
+        <label>Hindi</label>
+        <br/><br/>
+        <label>Email:</label><br>
+        <input type="text" id="email"><br>
+        <label>Password:</label><br>
+        <input type="password" id="Password"><br>
+        <select>
+          <option>--SELECT--</option>
+            <option>Ap</option>
+            <option>Ts</option>
+            <option>kerala</option>
+            <option>punjab</option>
+            <option>Ar</option>
+        </select>
+        <br>
+        <button id="button" class="submit">SUBMIT</button>
+     </form>
+
+    </body>
+</html>
